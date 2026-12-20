@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frazzle Dazzle | Scary Romantic</title>
+<meta name="description" content="A romantic dramedy about frazzled Sam, who tries to become someone else to impress the painter Brock. Written by Tyler Forrest &amp; Krissy Baca.">
+<meta name="theme-color" content="#1A070A">
+<link rel="canonical" href="https://scaryromantic.com/frazzledazzle/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scary Romantic">
+<meta property="og:title" content="Frazzle Dazzle">
+<meta property="og:description" content="A romantic dramedy about frazzled Sam, who tries to become someone else to impress the painter Brock. Written by Tyler Forrest &amp; Krissy Baca.">
+<meta property="og:url" content="https://scaryromantic.com/frazzledazzle/">
+<meta property="og:image" content="https://scaryromantic.com/frazzledazzle/images/og.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="Gold script reading Frazzle Dazzle over draped crimson satin with a gold embroidered border.">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Frazzle Dazzle">
+<meta name="twitter:description" content="A romantic dramedy set in Sierra Madre. Written by Tyler Forrest &amp; Krissy Baca.">
+<meta name="twitter:image" content="https://scaryromantic.com/frazzledazzle/images/og.jpg">
+
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="apple-touch-icon" href="../favicon.png">
+<link rel="preload" href="../lunarvelvetdidone-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="images/fabric-hero.jpg" as="image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+  @font-face {
+    font-family: 'Lunar Velvet Didone';
+    src: url('../lunarvelvetdidone-regular.woff2') format('woff2'),
+         url('../lunarvelvetdidone-regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  :root {
+    --obsidian: #12080A;
+    --crimson: #7A1424;
+    --wine: #4A0E1C;
+    --gold: #C69C53;
+    --gold-bright: #E0C27A;
+    --ivory: #f5f0eb;
+    --body: #d2c6ba;
+    --muted: #a8988c;
+    --line: rgba(245, 240, 235, 0.12);
+    --gold-line: rgba(198, 156, 83, 0.45);
+    --display: 'Lunar Velvet Didone', 'Cormorant Garamond', Georgia, serif;
+    --serif: 'Cormorant Garamond', Georgia, serif;
+    --sans: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    --nav-h: 72px;
+    --measure: 68ch;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 12px); background: var(--obsidian); color-scheme: dark; }
+  body {
+    margin: 0;
+    background: var(--obsidian);
+    color: var(--ivory);
+    font-family: var(--sans);
+    font-weight: 300;
+    font-size: 1.02rem;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+  ::selection { background: var(--crimson); color: var(--ivory); }
+  :focus-visible { outline: 1px solid var(--gold); outline-offset: 3px; }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 80;
+    opacity: 0.045;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='140' height='140'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .wrap {
+    width: min(1120px, calc(100% - clamp(2.5rem, 8vw, 8rem)));
+    margin-inline: auto;
+  }
+
+  .eyebrow {
+    margin: 0 0 0.85rem;
+    font-family: var(--sans);
+    font-size: 0.68rem;
+    font-weight: 400;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  h1, h2, h3 {
+    font-family: var(--display);
+    font-weight: 400;
+    letter-spacing: 0.01em;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: clamp(2.5rem, 5vw, 4.25rem);
+    line-height: 0.96;
+    text-wrap: balance;
+  }
+
+  section[id] { scroll-margin-top: calc(var(--nav-h) + 8px); }
+
+  .band { padding: clamp(4.5rem, 10vh, 7.5rem) 0; }
+  .band + .band { border-top: 1px solid var(--line); }
+  .band-wine { background: #1c0b10; border-top-color: transparent; }
+
+  .site-nav {
+    position: fixed;
+    inset: 0 0 auto 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: var(--nav-h);
+    padding: 0 clamp(1.25rem, 4vw, 3rem);
+    background: rgba(18, 8, 10, 0.78);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(245, 240, 235, 0.08);
+  }
+  .brand { display: inline-flex; align-items: center; text-decoration: none; }
+  .brand img { height: 38px; width: auto; }
+  .site-nav ul {
+    display: flex;
+    gap: 1.85rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .site-nav a {
+    text-decoration: none;
+    font-size: 0.72rem;
+    font-weight: 400;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    transition: color 0.3s;
+  }
+  .site-nav a:hover,
+  .site-nav a.is-active { color: var(--ivory); }
+  .site-nav a.is-active { color: var(--gold); }
+  .nav-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+  .nav-toggle-bars,
+  .nav-toggle-bars::before,
+  .nav-toggle-bars::after {
+    display: block;
+    width: 20px;
+    height: 1px;
+    background: var(--ivory);
+    position: relative;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+  }
+  .nav-toggle-bars::before,
+  .nav-toggle-bars::after {
+    content: "";
+    position: absolute;
+    left: 0;
+  }
+  .nav-toggle-bars::before { top: -6px; }
+  .nav-toggle-bars::after { top: 6px; }
+  .nav-toggle[aria-expanded="true"] .nav-toggle-bars { background: transparent; }
+  .nav-toggle[aria-expanded="true"] .nav-toggle-bars::before { top: 0; transform: rotate(45deg); }
+  .nav-toggle[aria-expanded="true"] .nav-toggle-bars::after { top: 0; transform: rotate(-45deg); }
+
+  .hero {
+    position: relative;
+    min-height: 100svh;
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: clamp(2.75rem, 7vh, 5rem);
+  }
+  .hero-media { position: absolute; inset: 0; }
+  .hero-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 42%;
+  }
+  .hero-scrim {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(180deg,
+        rgba(18, 8, 10, 0.42) 0%,
+        rgba(18, 8, 10, 0.12) 22%,
+        rgba(18, 8, 10, 0.18) 48%,
+        rgba(18, 8, 10, 0.72) 74%,
+        #12080A 100%);
+  }
+  .hero-copy { position: relative; z-index: 2; }
+  .hero h1 {
+    margin: 0;
+    max-width: min(34rem, 86vw);
+  }
+  .hero h1 img {
+    width: 100%;
+    height: auto;
+    filter: drop-shadow(0 10px 28px rgba(0, 0, 0, 0.45));
+  }
+  .credit {
+    margin: 1.15rem 0 0;
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold-bright);
+  }
+  .logline {
+    max-width: 40rem;
+    margin: 1.25rem 0 0;
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 500;
+    font-size: clamp(1.22rem, 1.85vw, 1.62rem);
+    line-height: 1.42;
+    color: #f3ece4;
+  }
+
+  .synopsis-grid {
+    display: grid;
+    grid-template-columns: minmax(160px, 0.62fr) minmax(0, 1.5fr);
+    gap: clamp(1.75rem, 4vw, 4.5rem);
+    align-items: start;
+  }
+  .synopsis-heading { position: sticky; top: calc(var(--nav-h) + 1.75rem); }
+  .prose { max-width: var(--measure); }
+  .prose p {
+    margin: 0;
+    color: var(--body);
+    font-size: 1.05rem;
+    font-weight: 300;
+    line-height: 1.85;
+  }
+  .prose p + p { margin-top: 1.35rem; }
+  .prose p:first-of-type::first-letter {
+    font-family: var(--display);
+    float: left;
+    font-size: 3.7rem;
+    line-height: 0.78;
+    padding: 0.08em 0.1em 0 0;
+    color: var(--gold);
+  }
+  .prose em {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 500;
+    color: var(--ivory);
+  }
+
+  .cast {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem 1.75rem;
+    margin-top: 2.25rem;
+  }
+  .cast article {
+    padding: 1.35rem 0 0.2rem;
+    border-top: 1px solid var(--gold-line);
+  }
+  .cast h3 {
+    margin: 0 0 0.55rem;
+    font-size: clamp(1.7rem, 2.4vw, 2.15rem);
+    line-height: 1.05;
+  }
+  .cast p {
+    margin: 0;
+    color: var(--body);
+    font-size: 0.98rem;
+    line-height: 1.7;
+  }
+  .cast .role {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-family: var(--sans);
+    font-size: 0.64rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .tone-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    gap: clamp(1.75rem, 4vw, 4rem);
+    align-items: center;
+  }
+  .tone-still { margin: 0; }
+  .tone-still img {
+    width: 100%;
+    height: auto;
+    box-shadow: 0 0 0 1px var(--gold-line), 0 24px 60px rgba(0, 0, 0, 0.35);
+  }
+  .tone-still figcaption {
+    margin-top: 0.8rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.03em;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+  .tenets {
+    list-style: none;
+    margin: 1.75rem 0 0;
+    padding: 0;
+  }
+  .tenets li {
+    padding: 1.15rem 0;
+    border-top: 1px solid rgba(245, 240, 235, 0.14);
+  }
+  .tenets li:last-child { border-bottom: 1px solid rgba(245, 240, 235, 0.14); }
+  .tenets h3 {
+    margin: 0 0 0.4rem;
+    font-size: clamp(1.45rem, 2vw, 1.85rem);
+    line-height: 1.1;
+  }
+  .tenets h3 span {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-family: var(--sans);
+    font-size: 0.64rem;
+    font-weight: 400;
+    letter-spacing: 0.24em;
+    color: var(--gold-bright);
+  }
+  .tenets p {
+    margin: 0;
+    color: var(--body);
+    font-size: 0.98rem;
+    line-height: 1.7;
+  }
+
+  .setting-copy {
+    max-width: 46rem;
+    margin-top: 1.4rem;
+  }
+  .setting-copy p {
+    margin: 0;
+    color: var(--body);
+    font-size: 1.05rem;
+    line-height: 1.85;
+  }
+  .setting-copy p + p { margin-top: 1.15rem; }
+  .setting-photos {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 1.25rem;
+    margin-top: 2.25rem;
+  }
+  .setting-photos figure { margin: 0; }
+  .setting-photos img { width: 100%; height: auto; object-fit: cover; }
+  .setting-photos .tall { grid-row: span 2; }
+  .setting-photos figcaption {
+    margin-top: 0.7rem;
+    font-size: 0.78rem;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+
+  .subhead {
+    margin: clamp(3.25rem, 7vh, 5rem) 0 1.15rem;
+    font-size: clamp(1.7rem, 3vw, 2.35rem);
+    line-height: 1.05;
+  }
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.65rem 1.75rem;
+    align-items: start;
+  }
+  .frame { margin: 0; }
+  .frame-wide { grid-column: 1 / -1; }
+  .frame button {
+    display: block;
+    width: 100%;
+    position: relative;
+    text-align: left;
+  }
+  .frame img { width: 100%; height: auto; }
+  .frame button::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    box-shadow: inset 0 0 0 1px rgba(198, 156, 83, 0);
+    transition: box-shadow 0.35s ease;
+    pointer-events: none;
+  }
+  .frame button:hover::after,
+  .frame button:focus-visible::after {
+    box-shadow: inset 0 0 0 1px rgba(198, 156, 83, 0.9);
+  }
+  .zoom {
+    position: absolute;
+    right: 0.7rem;
+    bottom: 0.7rem;
+    padding: 0.35rem 0.55rem;
+    background: rgba(18, 8, 10, 0.72);
+    color: var(--gold);
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+  figcaption {
+    margin-top: 0.75rem;
+    max-width: 46ch;
+    font-size: 0.78rem;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+  .cap-kicker {
+    display: block;
+    margin-bottom: 0.28rem;
+    font-size: 0.62rem;
+    font-weight: 400;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .palette {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .chip {
+    display: block;
+    height: 92px;
+    border: 1px solid rgba(245, 240, 235, 0.16);
+  }
+  .swatch-name {
+    display: block;
+    margin-top: 0.8rem;
+    font-family: var(--display);
+    font-size: 1.2rem;
+    line-height: 1.15;
+    color: var(--ivory);
+  }
+  .swatch-hex {
+    display: block;
+    margin-top: 0.28rem;
+    font-size: 0.68rem;
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    color: var(--gold);
+  }
+  .swatch-role {
+    display: block;
+    margin-top: 0.45rem;
+    font-size: 0.82rem;
+    line-height: 1.45;
+    color: var(--body);
+  }
+
+  .writers {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem;
+    margin-top: 2rem;
+  }
+  .writers figure { margin: 0; }
+  .writers img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    object-position: center 18%;
+    box-shadow: 0 0 0 1px var(--gold-line);
+  }
+  .writers figcaption {
+    margin-top: 0.85rem;
+    font-family: var(--display);
+    font-size: 1.45rem;
+    color: var(--ivory);
+  }
+  .writers .cap-kicker { margin-bottom: 0.35rem; }
+  .contact-line {
+    margin: 2rem 0 0;
+    color: var(--body);
+  }
+  .contact-line a {
+    color: var(--gold-bright);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(198, 156, 83, 0.45);
+  }
+  .contact-line a:hover { border-bottom-color: var(--gold-bright); }
+
+  .site-footer {
+    padding: 2.75rem clamp(1.25rem, 4vw, 3rem) 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+  }
+  .footer-brand {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+  }
+  .footer-brand img { height: 148px; width: auto; }
+  .site-footer p {
+    margin: 0;
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+  }
+  .footer-back {
+    text-decoration: none;
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    transition: color 0.3s;
+  }
+  .footer-back:hover { color: var(--ivory); }
+
+  #lightbox {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    max-width: calc(100vw - 1.5rem);
+    max-height: calc(100vh - 1.5rem);
+    overflow: visible;
+  }
+  #lightbox::backdrop { background: rgba(18, 8, 10, 0.9); }
+  .lightbox-panel {
+    position: relative;
+    background: var(--obsidian);
+    border: 1px solid var(--gold-line);
+    padding: 0.7rem;
+    max-width: min(1040px, calc(100vw - 1.5rem));
+  }
+  .lightbox-panel img {
+    width: auto;
+    max-width: 100%;
+    max-height: min(78vh, 860px);
+    height: auto;
+    margin-inline: auto;
+  }
+  .lightbox-caption {
+    margin: 0.7rem 0.2rem 0.15rem;
+    font-size: 0.78rem;
+    line-height: 1.5;
+    color: var(--body);
+  }
+  .lightbox-close {
+    display: block;
+    margin: 0.15rem 0.15rem 0.55rem auto;
+    color: var(--gold);
+    font-size: 0.62rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+  .lightbox-caption .cap-kicker { margin-bottom: 0.2rem; }
+
+  @media (max-width: 980px) {
+    .synopsis-grid,
+    .tone-grid,
+    .gallery,
+    .setting-photos,
+    .writers { grid-template-columns: 1fr; }
+    .synopsis-heading { position: static; }
+    .setting-photos .tall { grid-row: auto; }
+    .palette { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cast { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 760px) {
+    :root { --nav-h: 60px; }
+    .nav-toggle { display: flex; }
+    .site-nav ul {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      flex-direction: column;
+      gap: 0;
+      padding: 0.35rem 0 0.75rem;
+      background: rgba(18, 8, 10, 0.98);
+      border-bottom: 1px solid rgba(245, 240, 235, 0.08);
+    }
+    .site-nav ul.is-open { display: flex; }
+    .site-nav li a {
+      display: block;
+      padding: 0.95rem 1.25rem;
+    }
+    .brand img { height: 32px; }
+    .hero {
+      min-height: 0;
+      display: block;
+      padding: var(--nav-h) 0 0;
+    }
+    .hero-media { position: relative; aspect-ratio: 16 / 9; }
+    .hero-media img { position: absolute; inset: 0; }
+    .hero-scrim {
+      background: linear-gradient(180deg, rgba(18, 8, 10, 0.18) 0%, rgba(18, 8, 10, 0) 28%, rgba(18, 8, 10, 0.15) 62%, #12080A 100%);
+    }
+    .hero-copy { padding-top: 1.4rem; padding-bottom: 2.6rem; }
+    .hero h1 { max-width: min(22rem, 88vw); }
+    .eyebrow { letter-spacing: 0.16em; font-size: 0.62rem; }
+    h2 { font-size: clamp(2.15rem, 11vw, 2.8rem); }
+    .logline { font-size: 1.22rem; }
+    .site-footer {
+      flex-direction: column;
+      text-align: center;
+      gap: 1rem;
+    }
+    .footer-brand img { height: 124px; }
+    .palette { grid-template-columns: 1fr; }
+    .chip { height: 72px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      transition: none !important;
+      animation: none !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-nav">
+  <a class="brand" href="/" aria-label="Scary Romantic home">
+    <img src="../logo-mark.png" alt="" width="312" height="351">
+  </a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links">
+    <span class="nav-toggle-bars" aria-hidden="true"></span>
+    <span class="sr-only">Menu</span>
+  </button>
+  <ul id="site-nav-links">
+    <li><a href="#synopsis">Synopsis</a></li>
+    <li><a href="#characters">Characters</a></li>
+    <li><a href="#tone">Tone</a></li>
+    <li><a href="#setting">Setting</a></li>
+    <li><a href="#lookbook">Lookbook</a></li>
+  </ul>
+</header>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="hero-media">
+      <img
+        src="images/fabric-hero.jpg"
+        width="1920"
+        height="1080"
+        alt="Draped crimson satin and a gold embroidered border, lit by warm sparkles."
+        fetchpriority="high"
+        decoding="async">
+      <div class="hero-scrim" aria-hidden="true"></div>
+    </div>
+    <div class="hero-copy wrap">
+      <p class="eyebrow">A Scary Romantic Film · Romantic Dramedy</p>
+      <h1>
+        <img src="images/title-script.png" alt="Frazzle Dazzle" width="1100" height="661">
+      </h1>
+      <p class="credit">Written by Tyler Forrest &amp; Krissy Baca</p>
+      <p class="logline">When frazzled Sam falls for soulful artist Brock, she does everything she can to impress him, leading to a hilarious and heartfelt journey of discovering that the key to genuine romance is just being herself.</p>
+    </div>
+  </section>
+
+  <section class="band" id="synopsis">
+    <div class="wrap synopsis-grid">
+      <div class="synopsis-heading">
+        <p class="eyebrow">01</p>
+        <h2>Synopsis</h2>
+      </div>
+      <div class="prose">
+        <p>Samantha, called Sam, is a frazzled woman in her thirties living in Sierra Madre. She works at Super Sports, the sporting goods store her father Frank has run for decades, and she still plays volleyball with the same intensity she was raised to bring to everything. At home, her cat Whiskers keeps her company, and her neighbor Marcy arrives with gossip, soup, and opinions.</p>
+        <p>Frank announces that he is retiring and wants Sam to take over the store. The offer lands like a verdict. Sam is not sure she even wants the life she has been living for his approval.</p>
+        <p>Then Brock walks into Super Sports with his agent, Derek, looking for something to play with. Sam trips, tennis balls scatter, and Brock helps her pick them up. He is a painter, quiet and a little melancholy. She is clumsy, funny, and immediately interested.</p>
+        <p>They keep running into each other around town. What starts as awkward banter turns into dates, and Sam begins editing herself to fit the romance she thinks Brock wants. She reaches for the right clothes, the right opinions, and the right version of a woman who has it together. Meanwhile the store, the team, and her best friend Kelly all keep asking more of her than she can hold.</p>
+        <p><em>Frazzle Dazzle</em> follows Sam through that performance, as the gap between who she is and who she is pretending to be gets harder to hide.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-wine" id="characters">
+    <div class="wrap">
+      <p class="eyebrow">02</p>
+      <h2>Characters</h2>
+      <div class="cast">
+        <article>
+          <h3><span class="role">Samantha, called Sam</span>The lovable mess</h3>
+          <p>A woman in her thirties, an overachiever and a people pleaser. She grew up craving her father's approval and hides her quirks behind perfectionism and self-deprecating humor. Clumsy is her trademark. Deep down, she is still looking for a life that feels like hers.</p>
+        </article>
+        <article>
+          <h3><span class="role">Brock</span>The painter</h3>
+          <p>A kind, grounded artist in his late thirties, quietly grieving his late wife. His paintings hold the loss he has not finished living through. He is wise, a little stuck, and charmed by the woman who sends tennis balls across the shop floor.</p>
+        </article>
+        <article>
+          <h3><span class="role">Kelly</span>The best friend</h3>
+          <p>Sam's confident, bold best friend in her early thirties. Her flings are fun and empty, and she plays the part of the woman who has dating figured out. She is Sam's cheerleader and comic relief, and she is also learning what she actually wants.</p>
+        </article>
+        <article>
+          <h3><span class="role">Frank</span>The father</h3>
+          <p>Stubborn, loving, and emotionally awkward. Frank owns Super Sports and pushed Sam into sports to mold her into the son he never had. He is ready to retire, and he wants Sam to carry the store forward.</p>
+        </article>
+        <article>
+          <h3><span class="role">Marcy</span>The neighbor</h3>
+          <p>Sam's nosy older neighbor, always at the door with news, soup, and a plan to set Sam up with whoever just fixed something in the building. She brings warmth and comic trouble in equal measure.</p>
+        </article>
+        <article>
+          <h3><span class="role">Whiskers</span>The cat</h3>
+          <p>Sam's cat, and the one creature in her apartment who sees the whole frazzled picture. In this story, Whiskers talks back, offering the kind of straight advice Sam is not ready to give herself.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="tone">
+    <div class="wrap tone-grid">
+      <figure class="tone-still">
+        <img
+          src="images/apartment-evening.jpg"
+          width="1600"
+          height="900"
+          alt="A tabby cat sits on a sunlit sofa in a warm apartment, with an open book and a mug on the coffee table."
+          decoding="async">
+        <figcaption>Warm rooms, late light, and a cat who has opinions.</figcaption>
+      </figure>
+      <div>
+        <p class="eyebrow">03</p>
+        <h2>Tone</h2>
+        <ol class="tenets">
+          <li>
+            <h3><span>01</span>Warm and funny</h3>
+            <p>The comedy lives in missed socks, scattered tennis balls, bad dates, and a heroine who tries too hard. The laughs stay affectionate.</p>
+          </li>
+          <li>
+            <h3><span>02</span>Heartfelt</h3>
+            <p>Under the mess is a story about approval, grief, friendship, and the wish to be loved without performing for it.</p>
+          </li>
+          <li>
+            <h3><span>03</span>Slight magical realism</h3>
+            <p>Whiskers speaks to Sam in the quiet of her apartment, a small enchantment inside an otherwise recognizable life.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-wine" id="setting">
+    <div class="wrap">
+      <p class="eyebrow">04</p>
+      <h2>Sierra Madre</h2>
+      <div class="setting-copy">
+        <p>Sierra Madre is Southern California's Village of the Foothills, a place built for hidden romance. The town keeps a rare, intimate charm, with historic architecture and walkable streets that feel like a contained, timeless pocket away from the sprawl of Los Angeles.</p>
+        <p>The romantic spirit comes from the backdrop: quiet homes sitting beneath the San Gabriel Mountains. Big emotions play out in a small, sheltered town, personal and a little epic. It is the setting for Sam's heartfelt journey.</p>
+      </div>
+      <div class="setting-photos">
+        <figure class="tall">
+          <img src="images/sierra-theatre.jpg" width="1280" height="853" alt="The Sierra Madre Playhouse marquee on a sunny afternoon, with a woman sitting on the low wall in front of the theatre." decoding="async">
+          <figcaption>The Sierra Madre Playhouse, a neighborhood landmark in the town where the story lives.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/sierra-street.jpg" width="1280" height="853" alt="A red Sierra Madre Fire Department engine parked on a palm-lined street in warm late-day light." decoding="async">
+          <figcaption>Palm trees, small-town streets, and the easy light of the foothills.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/sierra-sign.jpg" width="1280" height="853" alt="Street signs for West Sierra Madre Boulevard and Auburn Avenue against trees and a bright sky." decoding="async">
+          <figcaption>West Sierra Madre Boulevard, the walkable heart of the village.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="lookbook">
+    <div class="wrap">
+      <p class="eyebrow">05</p>
+      <h2>Visual Identity &amp; Lookbook</h2>
+
+      <h3 class="subhead">Key Art &amp; Concept Frames</h3>
+      <div class="gallery">
+        <figure class="frame frame-wide">
+          <button type="button" data-lightbox aria-label="Enlarge title card">
+            <img src="images/title-card.jpg" width="1920" height="1080" alt="Title card: gold script reading Frazzle Dazzle over draped crimson satin with a gold embroidered border." decoding="async">
+            <span class="zoom" aria-hidden="true">Enlarge</span>
+          </button>
+          <figcaption><span class="cap-kicker">Title Card</span>Crimson satin, gold thread, and the film's script title.</figcaption>
+        </figure>
+        <figure class="frame">
+          <button type="button" data-lightbox aria-label="Enlarge studio canvases still">
+            <img src="images/studio-canvases.jpg" width="1600" height="900" alt="A painter's studio table crowded with brushes, with large canvases of a woman in red against gold leaf." decoding="async">
+            <span class="zoom" aria-hidden="true">Enlarge</span>
+          </button>
+          <figcaption><span class="cap-kicker">Brock's Studio</span>Red and gold portraits, the private world Sam walks into.</figcaption>
+        </figure>
+        <figure class="frame">
+          <button type="button" data-lightbox aria-label="Enlarge studio easel still">
+            <img src="images/studio-easel.jpg" width="1600" height="900" alt="An easel and leaning canvases in a worn studio, painted in red, gold, and warm shadow." decoding="async">
+            <span class="zoom" aria-hidden="true">Enlarge</span>
+          </button>
+          <figcaption><span class="cap-kicker">The Work</span>Paint on the floor, canvases in progress, grief made visible.</figcaption>
+        </figure>
+        <figure class="frame">
+          <button type="button" data-lightbox aria-label="Enlarge blue studio still">
+            <img src="images/studio-blue.jpg" width="1600" height="900" alt="A cooler blue-lit studio filled with portraits of women in quiet poses." decoding="async">
+            <span class="zoom" aria-hidden="true">Enlarge</span>
+          </button>
+          <figcaption><span class="cap-kicker">A Quieter Room</span>The studio after hours, when the paintings keep their own company.</figcaption>
+        </figure>
+        <figure class="frame">
+          <button type="button" data-lightbox aria-label="Enlarge sports store still">
+            <img src="images/sports-store.jpg" width="1600" height="900" alt="A busy sporting goods store with rackets on the wall, clothing racks, and shoppers in the aisle." decoding="async">
+            <span class="zoom" aria-hidden="true">Enlarge</span>
+          </button>
+          <figcaption><span class="cap-kicker">Super Sports</span>Frank's store, where Sam works and where the meet-cute begins.</figcaption>
+        </figure>
+        <figure class="frame">
+          <button type="button" data-lightbox aria-label="Enlarge volleyball court still">
+            <img src="images/volleyball.jpg" width="1600" height="900" alt="An empty indoor volleyball court with a polished wood floor, net, and bleachers." decoding="async">
+            <span class="zoom" aria-hidden="true">Enlarge</span>
+          </button>
+          <figcaption><span class="cap-kicker">The Court</span>Volleyball is still part of the life Sam inherited from her father.</figcaption>
+        </figure>
+        <figure class="frame">
+          <button type="button" data-lightbox aria-label="Enlarge messy apartment still">
+            <img src="images/apartment-mess.jpg" width="1600" height="900" alt="A cluttered apartment with clothes on the floor, a worn armchair, and a cat standing on the windowsill." decoding="async">
+            <span class="zoom" aria-hidden="true">Enlarge</span>
+          </button>
+          <figcaption><span class="cap-kicker">Sam's Apartment</span>The frazzled home base, with Whiskers keeping watch.</figcaption>
+        </figure>
+        <figure class="frame frame-wide">
+          <button type="button" data-lightbox aria-label="Enlarge kitchen still">
+            <img src="images/kitchen-cat.jpg" width="1600" height="900" alt="A black cat sits on a sunlit kitchen counter beside a kettle, fruit, and a window with sheer curtains." decoding="async">
+            <span class="zoom" aria-hidden="true">Enlarge</span>
+          </button>
+          <figcaption><span class="cap-kicker">Morning Light</span>Natural light, real rooms, and the small chaos of Sam's days.</figcaption>
+        </figure>
+      </div>
+
+      <h3 class="subhead">Color Palette</h3>
+      <ul class="palette">
+        <li>
+          <span class="chip" style="background:#7A1424"></span>
+          <span class="swatch-name">Satin Crimson</span>
+          <span class="swatch-hex">#7A1424</span>
+          <span class="swatch-role">The lookbook fabric, romance, heat</span>
+        </li>
+        <li>
+          <span class="chip" style="background:#4A0E1C"></span>
+          <span class="swatch-name">Wine</span>
+          <span class="swatch-hex">#4A0E1C</span>
+          <span class="swatch-role">Deep folds, evening rooms, the Scary Romantic red</span>
+        </li>
+        <li>
+          <span class="chip" style="background:#C69C53"></span>
+          <span class="swatch-name">Script Gold</span>
+          <span class="swatch-hex">#C69C53</span>
+          <span class="swatch-role">Title lettering, embroidery, warm metal</span>
+        </li>
+        <li>
+          <span class="chip" style="background:#D9A76A"></span>
+          <span class="swatch-name">Late Light</span>
+          <span class="swatch-hex">#D9A76A</span>
+          <span class="swatch-role">Apartment sun, Sierra Madre afternoons</span>
+        </li>
+        <li>
+          <span class="chip" style="background:#12080A"></span>
+          <span class="swatch-name">Night Wine</span>
+          <span class="swatch-hex">#12080A</span>
+          <span class="swatch-role">Page ground, quiet after the sparkle</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band band-wine" id="writers">
+    <div class="wrap">
+      <p class="eyebrow">06</p>
+      <h2>Writers</h2>
+      <p class="prose" style="margin-top:1.25rem; max-width:42rem;">Frazzle Dazzle was written by Tyler Forrest and Krissy Baca.</p>
+      <div class="writers">
+        <figure>
+          <img src="images/writer-tyler.jpg" width="900" height="600" alt="Tyler Forrest sits on a folding chair in a sunny yard, wearing sunglasses and an olive shirt." decoding="async">
+          <figcaption><span class="cap-kicker">Writer</span>Tyler Forrest</figcaption>
+        </figure>
+        <figure>
+          <img src="images/writer-krissy.jpg" width="900" height="600" alt="Krissy Baca sits on a folding chair in a sunny yard, wearing sunglasses, a white off-shoulder top, and tan boots." decoding="async">
+          <figcaption><span class="cap-kicker">Writer</span>Krissy Baca</figcaption>
+        </figure>
+      </div>
+      <p class="contact-line">For inquiries, write to <a href="mailto:contact@scaryromantic.com">contact@scaryromantic.com</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <a class="footer-brand" href="/">
+    <img src="../logo-full.png" alt="Scary Romantic" width="520" height="506">
+  </a>
+  <p>© 2026 Scary Romantic. All rights reserved.</p>
+  <a class="footer-back" href="/">scaryromantic.com</a>
+</footer>
+
+<dialog id="lightbox" aria-label="Enlarged concept frame">
+  <div class="lightbox-panel">
+    <button class="lightbox-close" type="button">Close</button>
+    <img alt="">
+    <p class="lightbox-caption"><span class="cap-kicker"></span><span class="cap-text"></span></p>
+  </div>
+</dialog>
+
+<script>
+  const toggle = document.querySelector('.nav-toggle');
+  const links = document.getElementById('site-nav-links');
+  const toggleLabel = toggle.querySelector('.sr-only');
+
+  toggle.addEventListener('click', () => {
+    const open = links.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggleLabel.textContent = open ? 'Close menu' : 'Menu';
+  });
+
+  const navLinks = Array.from(links.querySelectorAll('a'));
+  navLinks.forEach((a) => {
+    a.addEventListener('click', () => {
+      links.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggleLabel.textContent = 'Menu';
+    });
+  });
+
+  const linkById = new Map(navLinks.map((a) => [a.getAttribute('href').slice(1), a]));
+  const navObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      navLinks.forEach((a) => {
+        a.classList.remove('is-active');
+        a.removeAttribute('aria-current');
+      });
+      const link = linkById.get(entry.target.id);
+      if (link) {
+        link.classList.add('is-active');
+        link.setAttribute('aria-current', 'true');
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+  document.querySelectorAll('main section[id]').forEach((section) => navObserver.observe(section));
+
+  const dialog = document.getElementById('lightbox');
+  const lightboxImg = dialog.querySelector('img');
+  const lightboxKicker = dialog.querySelector('.lightbox-caption .cap-kicker');
+  const lightboxText = dialog.querySelector('.lightbox-caption .cap-text');
+
+  document.querySelectorAll('[data-lightbox]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const img = btn.querySelector('img');
+      const caption = btn.parentElement.querySelector('figcaption');
+      const kickerEl = caption ? caption.querySelector('.cap-kicker') : null;
+      lightboxImg.src = img.currentSrc || img.src;
+      lightboxImg.alt = img.alt;
+      lightboxKicker.textContent = kickerEl ? kickerEl.textContent.trim() : '';
+      if (caption) {
+        const clone = caption.cloneNode(true);
+        const kick = clone.querySelector('.cap-kicker');
+        if (kick) kick.remove();
+        lightboxText.textContent = clone.textContent.trim();
+      } else {
+        lightboxText.textContent = '';
+      }
+      dialog.showModal();
+    });
+  });
+
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.querySelector('.lightbox-close').addEventListener('click', () => dialog.close());
+</script>
+</body>
+</html>
